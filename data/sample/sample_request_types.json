@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Contract review",
+    "description": "Review, redline, or approve a contract or agreement"
+  },
+  {
+    "name": "NDA request",
+    "description": "New NDA or confidentiality agreement needed"
+  },
+  {
+    "name": "Procurement approval",
+    "description": "Legal approval for new vendor, supplier, or purchase"
+  },
+  {
+    "name": "Regulatory question",
+    "description": "Compliance, regulatory, or licensing question"
+  },
+  {
+    "name": "Employment matter",
+    "description": "HR-related legal question, offer letters, terminations, policies"
+  },
+  {
+    "name": "General legal question",
+    "description": "General legal inquiry not covered by other categories"
+  }
+]

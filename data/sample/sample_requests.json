@@ -1,0 +1,155 @@
+[
+  {
+    "title": "NDA needed for partnership discussion with Acme Corp",
+    "description": "We're entering exploratory partnership discussions with Acme Corp and need a mutual NDA in place before our first meeting next Tuesday. Contact there is Jane Smith, jane@acmecorp.example.com. Standard terms should be fine.",
+    "requester_name": "Tom Rivera",
+    "requester_email": "tom.rivera@example.com",
+    "requester_department": "Business Development",
+    "status": "resolved",
+    "days_ago": 14
+  },
+  {
+    "title": "Review SaaS subscription agreement from CloudVault",
+    "description": "CloudVault sent over their standard subscription agreement for our enterprise plan. Contract value is $85,000/year for 3 years. Need legal review before we can sign. Procurement has already approved the budget. The agreement includes data processing terms we should look at carefully.",
+    "requester_name": "Lisa Park",
+    "requester_email": "lisa.park@example.com",
+    "requester_department": "Engineering",
+    "status": "in_progress",
+    "days_ago": 3
+  },
+  {
+    "title": "New vendor approval - DataSync Analytics",
+    "description": "Requesting legal approval to onboard DataSync Analytics as a data analytics vendor. They'll be processing some customer usage data. Annual cost is approximately $42,000. Need to complete vendor risk assessment and review their security practices. No rush on this one.",
+    "requester_name": "Ahmed Hassan",
+    "requester_email": "ahmed.hassan@example.com",
+    "requester_department": "Product",
+    "status": "new",
+    "days_ago": 1
+  },
+  {
+    "title": "GDPR compliance question for new EU feature",
+    "description": "We're launching a new feature that will collect user behavioral data for EU customers. Need guidance on GDPR compliance requirements, specifically around consent mechanisms and data retention policies. Product launch is targeted for Q2.",
+    "requester_name": "Maria Santos",
+    "requester_email": "maria.santos@example.com",
+    "requester_department": "Product",
+    "status": "new",
+    "days_ago": 2
+  },
+  {
+    "title": "Employment offer letter review - Senior Engineer",
+    "description": "HR needs legal review of the offer letter for a senior engineer candidate. The offer includes equity compensation and a non-compete clause. Candidate is currently based in California. We need this reviewed ASAP as the candidate has another offer with a deadline of Friday.",
+    "requester_name": "Jennifer Kim",
+    "requester_email": "jennifer.kim@example.com",
+    "requester_department": "Human Resources",
+    "status": "resolved",
+    "days_ago": 7
+  },
+  {
+    "title": "Contract renewal - Meridian Consulting MSA",
+    "description": "Our Master Service Agreement with Meridian Consulting is up for renewal next month. They're proposing a 15% rate increase and some changes to the liability cap. Current contract value is $200,000/year. Need review of the proposed amendments before our negotiation call.",
+    "requester_name": "David Chen",
+    "requester_email": "david.chen@example.com",
+    "requester_department": "Operations",
+    "status": "in_progress",
+    "days_ago": 5
+  },
+  {
+    "title": "Confidentiality agreement for board advisor",
+    "description": "We're bringing on a new board advisor and need a confidentiality/NDA agreement. This person will have access to financial projections and strategic plans. Standard mutual NDA should work but want to make sure IP assignment provisions are included.",
+    "requester_name": "Rachel Foster",
+    "requester_email": "rachel.foster@example.com",
+    "requester_department": "Executive",
+    "status": "new",
+    "days_ago": 0
+  },
+  {
+    "title": "SOX compliance audit preparation",
+    "description": "Our annual SOX compliance audit is coming up in 6 weeks. Need legal to review our current controls documentation and advise on any gaps. The external auditors will be from Deloitte. Last year we had findings around access controls that need to be addressed.",
+    "requester_name": "Karen Mitchell",
+    "requester_email": "karen.mitchell@example.com",
+    "requester_department": "Finance",
+    "status": "new",
+    "days_ago": 4
+  },
+  {
+    "title": "Severance agreement review",
+    "description": "Need legal review of a severance agreement for a departing VP. The package includes 6 months salary continuation, COBRA coverage, and accelerated vesting. Need to ensure the release language is comprehensive and the non-disparagement clause is enforceable.",
+    "requester_name": "Jennifer Kim",
+    "requester_email": "jennifer.kim@example.com",
+    "requester_department": "Human Resources",
+    "status": "resolved",
+    "days_ago": 21
+  },
+  {
+    "title": "Review vendor data processing agreement - TechFlow",
+    "description": "TechFlow is a new cloud infrastructure vendor. They've sent their standard DPA which we need to review against our privacy requirements. They'll be hosting some of our application workloads. Contract value is $120,000/year.",
+    "requester_name": "Michael Torres",
+    "requester_email": "michael.torres@example.com",
+    "requester_department": "Engineering",
+    "status": "in_progress",
+    "days_ago": 6
+  },
+  {
+    "title": "Can we use open source library with AGPL license?",
+    "description": "Engineering wants to use an open source library called FastGraph that's licensed under AGPL-3.0. It would be integrated into our backend processing pipeline. Need guidance on whether this is compatible with our proprietary product licensing. This is a general legal question about licensing.",
+    "requester_name": "Alex Nguyen",
+    "requester_email": "alex.nguyen@example.com",
+    "requester_department": "Engineering",
+    "status": "new",
+    "days_ago": 1
+  },
+  {
+    "title": "Urgent - Litigation hold notice needed",
+    "description": "We've received a demand letter from a former employee alleging wrongful termination. Need to immediately issue a litigation hold notice to preserve all relevant documents and communications. The demand letter references emails from the past 18 months. This is critical and time-sensitive.",
+    "requester_name": "Jennifer Kim",
+    "requester_email": "jennifer.kim@example.com",
+    "requester_department": "Human Resources",
+    "status": "resolved",
+    "days_ago": 10
+  },
+  {
+    "title": "NDA for potential acquisition target",
+    "description": "We're evaluating a potential acquisition of a small cybersecurity startup. Need a strong mutual NDA before we begin due diligence. This is highly confidential - only executive team should know. Need this by end of week.",
+    "requester_name": "Rachel Foster",
+    "requester_email": "rachel.foster@example.com",
+    "requester_department": "Executive",
+    "status": "resolved",
+    "days_ago": 30
+  },
+  {
+    "title": "Procurement approval - Office lease renewal",
+    "description": "Our office lease at 100 Market Street is coming up for renewal. The landlord is proposing a 3-year extension with a 5% annual increase. Current annual rent is $480,000. Need legal review of the lease terms and any negotiation leverage we might have.",
+    "requester_name": "David Chen",
+    "requester_email": "david.chen@example.com",
+    "requester_department": "Operations",
+    "status": "in_progress",
+    "days_ago": 8
+  },
+  {
+    "title": "CCPA data deletion request process",
+    "description": "We've been receiving an increasing number of CCPA data deletion requests from California consumers. Need legal to review our current deletion process and confirm it meets all CCPA requirements, including the 45-day response window. When you get a chance - no immediate rush.",
+    "requester_name": "Maria Santos",
+    "requester_email": "maria.santos@example.com",
+    "requester_department": "Product",
+    "status": "new",
+    "days_ago": 3
+  },
+  {
+    "title": "Review amendment to AWS Enterprise Agreement",
+    "description": "AWS has proposed an amendment to our Enterprise Agreement that changes the data residency provisions and updates their acceptable use policy. Current contract value is $2.1M/year. Amendment needs to be signed by month end. Please review and flag any concerns.",
+    "requester_name": "Michael Torres",
+    "requester_email": "michael.torres@example.com",
+    "requester_department": "Engineering",
+    "status": "new",
+    "days_ago": 2
+  },
+  {
+    "title": "New hire non-compete enforceability question",
+    "description": "We have a candidate who is currently bound by a non-compete agreement with their current employer (a competitor). The non-compete has 12 months remaining. Need guidance on enforceability in our state and any risks of hiring this person. The candidate is based in New York.",
+    "requester_name": "Jennifer Kim",
+    "requester_email": "jennifer.kim@example.com",
+    "requester_department": "Human Resources",
+    "status": "new",
+    "days_ago": 1
+  }
+]

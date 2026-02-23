@@ -1,0 +1,9 @@
+[
+  {"request_type": "Contract review", "team_member_email": "sarah.chen@example.com", "priority": 10},
+  {"request_type": "Contract review", "team_member_email": "james.obrien@example.com", "priority": 5},
+  {"request_type": "NDA request", "team_member_email": "sarah.chen@example.com", "priority": 10},
+  {"request_type": "Procurement approval", "team_member_email": "james.obrien@example.com", "priority": 10},
+  {"request_type": "Regulatory question", "team_member_email": "marcus.williams@example.com", "priority": 10},
+  {"request_type": "Employment matter", "team_member_email": "priya.patel@example.com", "priority": 10},
+  {"request_type": "General legal question", "team_member_email": "marcus.williams@example.com", "priority": 10}
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Sarah Chen",
+    "email": "sarah.chen@example.com",
+    "specialties": ["Contract review", "NDA request", "Procurement approval"]
+  },
+  {
+    "name": "Marcus Williams",
+    "email": "marcus.williams@example.com",
+    "specialties": ["Regulatory question", "General legal question"]
+  },
+  {
+    "name": "Priya Patel",
+    "email": "priya.patel@example.com",
+    "specialties": ["Employment matter"]
+  },
+  {
+    "name": "James O'Brien",
+    "email": "james.obrien@example.com",
+    "specialties": ["Contract review", "Procurement approval"]
+  }
+]
