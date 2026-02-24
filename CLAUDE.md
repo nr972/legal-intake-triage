@@ -9,7 +9,7 @@ Legal request intake portal where business teams submit requests via a web form.
 - Project #3 in the Legal Quant portfolio (`legal-intake-triage`)
 - Follows NDA Generator (Project #11) and Contract Playbook Enforcement Engine (Project #1)
 - Reference `PORTFOLIO_STANDARDS.md` for cross-project patterns and requirements
-- MIT License, open-source with synthetic data only
+- MIT License, open-source with synthetic data only. The copyright line in the LICENSE file must read: `Copyright (c) 2026 Noam Raz and Pleasant Secret Labs`.
 
 ## Tech Stack
 
