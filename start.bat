@@ -42,7 +42,7 @@ timeout /t 5 /nobreak >nul
 
 REM Start Streamlit
 echo Starting frontend on port %FRONTEND_PORT%...
-start /b streamlit run frontend/app.py --server.port %FRONTEND_PORT% --server.headless true --browser.gatherUsageStats false
+start /b streamlit run lit_frontend/app.py --server.port %FRONTEND_PORT% --server.headless true --browser.gatherUsageStats false
 
 timeout /t 3 /nobreak >nul
 

@@ -57,7 +57,7 @@ legal-intake-triage/
 │       ├── extractor.py     # AI + regex fallback detail extraction
 │       ├── router.py        # Rule-based routing (DB lookup)
 │       └── triage.py        # Orchestrator: classify → (urgency || extract) → route
-├── frontend/
+├── lit_frontend/
 │   ├── app.py               # Streamlit main app, sidebar nav
 │   └── pages/
 │       ├── submit_request.py # Request submission form + triage results
@@ -103,7 +103,7 @@ legal-intake-triage/
 
 - **Start everything:** `./start.sh` (or `start.bat` on Windows)
 - **Start API only:** `uvicorn legal_intake.main:app --reload --port 8000`
-- **Start frontend only:** `streamlit run frontend/app.py --server.port 8501`
+- **Start frontend only:** `streamlit run lit_frontend/app.py --server.port 8501`
 - **Run tests:** `pytest tests/ -v`
 - **Docker:** `docker compose up`
 

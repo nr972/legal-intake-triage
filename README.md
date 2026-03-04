@@ -56,7 +56,7 @@ src/legal_intake/          # FastAPI backend
   routers/                 # API endpoints
   services/                # AI classification, urgency, extraction, routing
   seed.py                  # Sample data seeding
-frontend/                  # Streamlit UI
+lit_frontend/                  # Streamlit UI
   app.py                   # Main app
   pages/                   # Submit, dashboard, admin pages
 tests/                     # pytest test suite

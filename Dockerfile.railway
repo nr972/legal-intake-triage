@@ -4,7 +4,7 @@ WORKDIR /app
 
 COPY pyproject.toml .
 COPY src/ src/
-COPY frontend/ frontend/
+COPY lit_frontend/ lit_frontend/
 COPY data/sample/ data/sample/
 COPY railway_start.sh .
 

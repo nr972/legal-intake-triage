@@ -62,7 +62,7 @@ done
 
 # Start Streamlit frontend
 echo "Starting frontend on port $FRONTEND_PORT..."
-streamlit run frontend/app.py \
+streamlit run lit_frontend/app.py \
     --server.port "$FRONTEND_PORT" \
     --server.headless true \
     --browser.gatherUsageStats false &

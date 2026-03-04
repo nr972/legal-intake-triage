@@ -6,8 +6,8 @@ COPY pyproject.toml .
 COPY src/ src/
 RUN pip install --no-cache-dir .
 
-COPY frontend/ frontend/
+COPY lit_frontend/ lit_frontend/
 
 EXPOSE 8501
 
-CMD ["streamlit", "run", "frontend/app.py", "--server.port", "8501", "--server.headless", "true", "--browser.gatherUsageStats", "false"]
+CMD ["streamlit", "run", "lit_frontend/app.py", "--server.port", "8501", "--server.headless", "true", "--browser.gatherUsageStats", "false"]
